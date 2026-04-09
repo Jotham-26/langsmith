@@ -1,0 +1,164 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #2c3e50;
+    background: linear-gradient(135deg, #e8f4fc 0%, #d1e4f0 100%);
+    min-height: 100vh;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 50px 30px;
+    text-align: center;
+    border-radius: 20px;
+    margin-bottom: 35px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+}
+
+.tech-badge {
+    background: rgba(255,255,255,0.2);
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* SECTION */
+section {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+
+/* TITRE PRINCIPAL */
+section h2 {
+    color: #2a5298;
+    font-size: 1.7rem;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #2a5298;
+    display: inline-block;
+}
+
+/* BLOCS INTERNES */
+section div {
+    margin-bottom: 25px;
+    padding: 18px;
+    background: #f9fbfd;
+    border-radius: 12px;
+    border-left: 4px solid #2a5298;
+    transition: 0.3s ease;
+}
+
+section div:hover {
+    background: #f0f5fa;
+    transform: translateX(5px);
+}
+
+/* SOUS-TITRES */
+section div h3 {
+    color: #1e3c72;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+section div h3::before {
+    content: "◆";
+    color: #2a5298;
+}
+
+/* TEXTE */
+section div p {
+    color: #4a5568;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+/* LISTES (TRÈS IMPORTANT POUR TON HTML) */
+section div ul {
+    margin-left: 35px;
+    margin-top: 10px;
+}
+
+section div ul li {
+    margin-bottom: 8px;
+    color: #2d3748;
+    line-height: 1.6;
+    position: relative;
+}
+
+/* PUCE PERSONNALISÉE */
+section div ul li::marker {
+    color: #2a5298;
+    font-size: 1rem;
+}
+
+/* MISE EN VALEUR (strong) */
+section div ul li strong {
+    color: #1e3c72;
+}
+
+/* BLOCS SPÉCIAUX */
+.intro-section,
+.conclusion-section {
+    background: linear-gradient(135deg, #f0f7ff 0%, #e9f0f8 100%);
+    border-left: 5px solid #2a5298;
+}
+
+/* CODE */
+code {
+    background: #2d2d2d;
+    color: #f8f8f2;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-family: monospace;
+}
+
+/* HIGHLIGHT */
+.highlight {
+    background: #e8f0fe;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #1e3c72;
+    color: white;
+    border-radius: 20px;
+    margin-top: 20px;
+}
